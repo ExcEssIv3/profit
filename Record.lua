@@ -189,7 +189,7 @@ local function RecordDisenchant(itemID)
   end
   if #surprises > 0 then
     StaticPopup_Show("PROFIT_DISENCHANT_FOUND", string.format("%sProfit: disenchanting %s gave %s, which " ..
-      "Profit didn't expect%s.\n\nPlease leave a comment at github.com/ExcEssIv3/profit/issues with your " ..
+      "Profit didn't expect%s.\n\nPlease leave a comment at github.com/excessiv3/profit/issues with your " ..
       "/prof export so we can add it.", test and "(Test) " or "", link or ns.ItemName(itemID), table.concat(surprises, ", "),
       outcomes and "" or " (it didn't know this item could be disenchanted)"))
   end

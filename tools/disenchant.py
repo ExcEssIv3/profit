@@ -3,7 +3,8 @@
 The client's ItemDisenchantLoot table gives the brackets (item class, quality, item level range);
 this gives what each bracket yields. Keyed by (quality, item class, bracket MinLevel) as in
 ItemDisenchantLoot; each result is (chance %, min count, max count, item name).
-Source: warcraft.wiki.gg/wiki/Disenchanting_tables (Classic rows). Check in game if Forever changes them.
+Source: warcraft.wiki.gg/wiki/Disenchanting_tables (Classic rows), corrected where players' recordings
+(export/recorded.json) show Forever differs.
 """
 
 UNCOMMON, RARE, EPIC = 2, 3, 4
@@ -18,7 +19,7 @@ _UNCOMMON = [
     (31, "Soul Dust", (2, 5), "Lesser Mystic Essence", (1, 2), "Small Glowing Shard"),
     (36, "Vision Dust", (1, 2), "Greater Mystic Essence", (1, 2), "Large Glowing Shard"),
     (41, "Vision Dust", (2, 5), "Lesser Nether Essence", (1, 2), "Small Radiant Shard"),
-    (46, "Dream Dust", (1, 2), "Greater Nether Essence", (1, 2), "Large Radiant Shard"),
+    (46, "Dream Dust", (1, 2), "Greater Nether Essence", (1, 3), "Large Radiant Shard"),  # Forever: 3 seen
     (51, "Dream Dust", (2, 5), "Lesser Eternal Essence", (1, 2), "Small Brilliant Shard"),
     (56, "Illusion Dust", (1, 2), "Greater Eternal Essence", (1, 2), "Large Brilliant Shard"),
     (61, "Illusion Dust", (2, 5), "Greater Eternal Essence", (2, 3), "Large Brilliant Shard"),
@@ -60,6 +61,16 @@ for cls in (WEAPON, ARMOR):
     TABLE[(EPIC, cls, 51)] = [(100, 2, 4, "Small Brilliant Shard")]
     TABLE[(EPIC, cls, 56)] = [(100, 1, 1, "Nexus Crystal")]
     TABLE[(EPIC, cls, 61)] = [(100, 1, 2, "Nexus Crystal")]
+
+# Forever: green weapons of item level 21-25 give Greater Magic Essence, not Lesser Astral Essence
+# (recorded from items 880 and 3193; armor in this range gives Lesser Astral as in Classic).
+TABLE[(UNCOMMON, WEAPON, 21)] = [(c, lo, hi, "Greater Magic Essence" if name == "Lesser Astral Essence" else name)
+                                 for c, lo, hi, name in TABLE[(UNCOMMON, WEAPON, 21)]]
+
+# Items outside the client's brackets (Forever's own items): item ID -> results, as above.
+ITEMS = {
+    247883: [(100, 1, 1, "Luminous Residue")],  # Crude Wax Effigy (recorded, issue #16)
+}
 
 
 def required_skill(quality, min_level):

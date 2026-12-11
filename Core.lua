@@ -703,7 +703,7 @@ SlashCmdList.PROFIT = function(msg)
   elseif cmd == "debug" then
     if ns.ShowText then
       ns.ShowText("Profit: debug info", "Press Ctrl+C (Cmd+C on Mac) to copy, then paste it into your bug report " ..
-        "at github.com/ExcEssIv3/profit/issues.", DebugText())
+        "at github.com/excessiv3/profit/issues.", DebugText())
     else
       print(DebugText())
     end

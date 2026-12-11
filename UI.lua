@@ -563,6 +563,6 @@ end
 
 function ns.ShowExport()
   ns.ShowText("Profit: share your recordings", "Press Ctrl+C (Cmd+C on Mac) to copy, then post it as an issue " ..
-    "at github.com/ExcEssIv3/profit/issues. It contains only trainer skill levels, merchant items and " ..
+    "at github.com/excessiv3/profit/issues. It contains only trainer skill levels, merchant items and " ..
     "disenchant results you've seen.", ns.ExportString())
 end

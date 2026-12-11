@@ -38,7 +38,7 @@ In the window you can filter to recipes you know, recipes you know plus ones a t
 
 ## Help fill in the data
 
-Some information isn't in the game files, like the skill needed to learn trainer recipes, which vendors sell what, and what disenchanting gives. Profit records this automatically when you open trainer and merchant windows and when you disenchant. When the data is missing, Profit says so instead of guessing. If a disenchant gives something Profit didn't expect, a popup asks you to share it. To help everyone, type `/prof export`, copy the text, and post it at [github.com/ExcEssIv3/profit/issues](https://github.com/ExcEssIv3/profit/issues).
+Some information isn't in the game files, like the skill needed to learn trainer recipes, which vendors sell what, and what disenchanting gives. Profit records this automatically when you open trainer and merchant windows and when you disenchant. When the data is missing, Profit says so instead of guessing. If a disenchant gives something Profit didn't expect, a popup asks you to share it. To help everyone, type `/prof export`, copy the text, and post it at [github.com/excessiv3/profit/issues](https://github.com/excessiv3/profit/issues).
 
 ## Notes
 

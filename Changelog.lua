@@ -5,6 +5,14 @@ local addonName, ns = ...
 -- skips the popup and just records it.
 
 ns.Changelog = {
+  { "0.3.5", {
+    "Updated for client build 71346: Red Mageweave Bag now correctly needs 5 Bolts of Mageweave.",
+    "Disenchanting now matches what players have seen in WoW Forever: green weapons of item level " ..
+      "21 to 25 give Greater Magic Essence, Greater Nether Essence can come in threes, and Crude Wax " ..
+      "Effigy disenchants into Luminous Residue. Thanks to everyone who shared their /prof export!",
+    "The link to report what you've recorded is now written in lowercase " ..
+      "(github.com/excessiv3/profit/issues), so it can't be mistyped.",
+  } },
   { "0.3.4", {
     "Craft costs in item tooltips: any item a profession makes shows what it costs to craft, from the " ..
       "cheapest recipe you know, or the cheapest of any (marked \"not known\") if you know none. " ..

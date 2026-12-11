@@ -14,7 +14,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import db2
-from disenchant import TABLE as DISENCHANT_TABLE, required_skill
+from disenchant import ITEMS as DISENCHANT_ITEMS, TABLE as DISENCHANT_TABLE, required_skill
 import hotfixes
 import zockify
 
@@ -167,6 +167,17 @@ def build(build_id, refresh=False, use_zockify=True):
             item_bracket[i] = bracket
         elif disenchant_bracket(items.get(i), sparse[i], brackets, ignore_flag=True):
             no_disenchant.append(int(i))
+    # Items tools/disenchant.py lists by ID get a bracket of their own, keyed by the item ID.
+    # Their Enchanting skill is unknown. The addon finds them by ID (it matches ranges only for gear).
+    own_brackets, by_name = {}, item_ids_by_name(sparse)
+    for item_id, results in DISENCHANT_ITEMS.items():
+        row = sparse[str(item_id)]
+        bracket = str(item_id)
+        item_bracket[bracket] = bracket
+        level = int(row["ItemLevel"])
+        own_brackets[bracket] = {"ID": bracket, "Class": items[bracket]["ClassID"], "Quality": row["OverallQualityID"],
+                                 "MinLevel": level, "MaxLevel": level, "skill": None}
+        disenchant[bracket] = disenchant_results(results, by_name)
     for results in disenchant.values():
         used_items.update(r["item"] for r in results)
     item_table = {
@@ -188,11 +199,13 @@ def build(build_id, refresh=False, use_zockify=True):
     by_bracket = defaultdict(list)
     for i, bracket in item_bracket.items():
         by_bracket[bracket].append(int(i))
-    ranges = {b["ID"]: b for b in brackets}
+    ranges = {b["ID"]: b for b in brackets} | own_brackets
+    skill = {b: ranges[b]["skill"] if "skill" in ranges[b] else required_skill(int(ranges[b]["Quality"]), int(ranges[b]["MinLevel"]))
+             for b in disenchant}
     return {"build": build_id, "recipes": recipes, "items": item_table,
             "disenchant": {b: {"class": int(ranges[b]["Class"]), "quality": int(ranges[b]["Quality"]),
                                "min_level": int(ranges[b]["MinLevel"]), "max_level": int(ranges[b]["MaxLevel"]),
-                               "skill": required_skill(int(ranges[b]["Quality"]), int(ranges[b]["MinLevel"])),
+                               "skill": skill[b],
                                "results": disenchant[b], "items": sorted(by_bracket[b])}
                            for b in sorted(disenchant, key=int)},
             "no_disenchant": sorted(no_disenchant)}
@@ -275,9 +288,7 @@ def apply_hotfixes(recipes, items):
 
 def disenchant_brackets(rows, sparse):
     """Client bracket rows, and bracket ID -> [{item, chance, min, max}] from tools/disenchant.py."""
-    by_name = {}
-    for item_id, row in sparse.items():
-        by_name.setdefault(row["Display_lang"], int(item_id))
+    by_name = item_ids_by_name(sparse)
     brackets, results = [], {}
     for r in rows:
         if r["Subclass"] != "-1":
@@ -287,11 +298,20 @@ def disenchant_brackets(rows, sparse):
             print(f"  warning: no disenchant results for bracket {r['ID']} {key}; its items are left out")
             continue
         brackets.append(r)
-        results[r["ID"]] = [
-            {"item": by_name[name], "chance": chance, "min": low, "max": high}
-            for chance, low, high, name in DISENCHANT_TABLE[key]
-        ]
+        results[r["ID"]] = disenchant_results(DISENCHANT_TABLE[key], by_name)
     return brackets, results
+
+
+def item_ids_by_name(sparse):
+    by_name = {}
+    for item_id, row in sparse.items():
+        by_name.setdefault(row["Display_lang"], int(item_id))
+    return by_name
+
+
+def disenchant_results(table, by_name):
+    """[(chance, min, max, item name)] from tools/disenchant.py -> [{item, chance, min, max}]."""
+    return [{"item": by_name[name], "chance": chance, "min": low, "max": high} for chance, low, high, name in table]
 
 
 def disenchant_bracket(item, row, brackets, ignore_flag=False):

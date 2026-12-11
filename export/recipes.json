@@ -1,5 +1,5 @@
 {
- "build": "1.60.1.70888",
+ "build": "1.60.1.71346",
  "recipes": [
   {
    "spell": 1245250,
@@ -151,7 +151,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -1999,7 +1999,7 @@
     "learn": 140,
     "trainer": null,
     "yellow": 140,
-    "grey": 145
+    "grey": 140
    },
    "sources": [
     "item"
@@ -2871,8 +2871,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 160,
+    "trainer": 160,
     "yellow": 180,
     "grey": 220
    },
@@ -2962,8 +2962,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 165,
+    "trainer": 165,
     "yellow": 185,
     "grey": 225
    },
@@ -3147,11 +3147,12 @@
    "station": null,
    "skill": {
     "learn": 175,
-    "trainer": null,
+    "trainer": 175,
     "yellow": 195,
     "grey": 235
    },
    "sources": [
+    "trainer",
     "item"
    ],
    "recipe_items": [
@@ -3481,8 +3482,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 185,
+    "trainer": 185,
     "yellow": 205,
     "grey": 245
    },
@@ -3889,8 +3890,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 195,
+    "trainer": 195,
     "yellow": 215,
     "grey": 255
    },
@@ -3931,8 +3932,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 200,
+    "trainer": 200,
     "yellow": 220,
     "grey": 260
    },
@@ -4022,8 +4023,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 205,
+    "trainer": 205,
     "yellow": 220,
     "grey": 260
    },
@@ -4064,8 +4065,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 205,
+    "trainer": 205,
     "yellow": 220,
     "grey": 260
    },
@@ -4338,8 +4339,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 215,
+    "trainer": 215,
     "yellow": 230,
     "grey": 270
    },
@@ -4467,13 +4468,13 @@
    "tools": [],
    "station": "Fermenter",
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 215,
+    "trainer": 215,
     "yellow": 230,
     "grey": 270
    },
    "sources": [
-    "trainer_inferred"
+    "trainer"
    ],
    "recipe_items": [],
    "issues": [],
@@ -4738,8 +4739,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 230,
+    "trainer": 230,
     "yellow": 245,
     "grey": 285
    },
@@ -4776,8 +4777,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 230,
+    "trainer": 230,
     "yellow": 245,
     "grey": 285
    },
@@ -4865,8 +4866,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 235,
+    "trainer": 235,
     "yellow": 250,
     "grey": 290
    },
@@ -4956,8 +4957,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 235,
+    "trainer": 235,
     "yellow": 250,
     "grey": 290
    },
@@ -5157,8 +5158,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 250,
+    "trainer": 250,
     "yellow": 250,
     "grey": 260
    },
@@ -5244,8 +5245,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 240,
+    "trainer": 240,
     "yellow": 255,
     "grey": 295
    },
@@ -5527,8 +5528,8 @@
    "tools": [],
    "station": null,
    "skill": {
-    "learn": null,
-    "trainer": null,
+    "learn": 250,
+    "trainer": 250,
     "yellow": 265,
     "grey": 305
    },
@@ -9230,7 +9231,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -14452,7 +14453,7 @@
     "learn": 140,
     "trainer": null,
     "yellow": 140,
-    "grey": 145
+    "grey": 140
    },
    "sources": [
     "item"
@@ -20781,15 +20782,20 @@
    ],
    "station": "Anvil",
    "skill": {
-    "learn": null,
+    "learn": 205,
     "trainer": null,
     "yellow": 225,
     "grey": 245
    },
    "sources": [
-    "quest"
+    "item"
    ],
-   "recipe_items": [],
+   "recipe_items": [
+    {
+     "item": 7994,
+     "learn_skill": 205
+    }
+   ],
    "issues": [],
    "zockify": {
     "sources": [
@@ -34675,10 +34681,10 @@
    "reagents": [
     {
      "item": 6889,
-     "count": 2
+     "count": 1
     },
     {
-     "item": 10284,
+     "item": 2678,
      "count": 1
     }
    ],
@@ -34818,7 +34824,7 @@
      "count": 1
     },
     {
-     "item": 10284,
+     "item": 2678,
      "count": 1
     }
    ],
@@ -35854,7 +35860,7 @@
     "learn": 90,
     "trainer": null,
     "yellow": 95,
-    "grey": 105
+    "grey": 95
    },
    "sources": [
     "item"
@@ -36910,7 +36916,7 @@
     "learn": 140,
     "trainer": null,
     "yellow": 145,
-    "grey": 150
+    "grey": 145
    },
    "sources": [
     "item"
@@ -37717,7 +37723,7 @@
     "learn": 200,
     "trainer": null,
     "yellow": 205,
-    "grey": 220
+    "grey": 205
    },
    "sources": [
     "item"
@@ -40482,7 +40488,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -41584,7 +41590,7 @@
     "learn": 140,
     "trainer": null,
     "yellow": 140,
-    "grey": 145
+    "grey": 140
    },
    "sources": [
     "item"
@@ -52090,7 +52096,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -52195,7 +52201,7 @@
    },
    "reagents": [
     {
-     "item": 2570,
+     "item": 2589,
      "count": 1
     },
     {
@@ -52364,7 +52370,7 @@
      "count": 2
     },
     {
-     "item": 2570,
+     "item": 2589,
      "count": 1
     },
     {
@@ -54178,7 +54184,7 @@
     "learn": 140,
     "trainer": null,
     "yellow": 140,
-    "grey": 145
+    "grey": 140
    },
    "sources": [
     "item"
@@ -65316,7 +65322,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -65777,7 +65783,7 @@
     "learn": 140,
     "trainer": null,
     "yellow": 140,
-    "grey": 145
+    "grey": 140
    },
    "sources": [
     "item"
@@ -66671,7 +66677,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -72064,6 +72070,55 @@
    }
   },
   {
+   "spell": 1263031,
+   "name": "Tanning Rack",
+   "profession": "Leatherworking",
+   "makes": {
+    "item": 279941,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "item": 2319,
+     "count": 5
+    },
+    {
+     "item": 2321,
+     "count": 3
+    },
+    {
+     "item": 4470,
+     "count": 2
+    }
+   ],
+   "tools": [],
+   "station": null,
+   "skill": {
+    "learn": 125,
+    "trainer": null,
+    "yellow": 125,
+    "grey": 130
+   },
+   "sources": [
+    "item"
+   ],
+   "recipe_items": [
+    {
+     "item": 273096,
+     "learn_skill": 125
+    }
+   ],
+   "issues": [],
+   "zockify": {
+    "sources": [
+     "drop"
+    ],
+    "where": [
+     "Drop: Shadowfang Keep (Razorclaw the Butcher)"
+    ]
+   }
+  },
+  {
    "spell": 1255106,
    "name": "Totemic Leather Hood",
    "profession": "Leatherworking",
@@ -73310,55 +73365,6 @@
     ],
     "where": [
      "World drop (level 20–35)"
-    ]
-   }
-  },
-  {
-   "spell": 1263031,
-   "name": "Tanning Rack",
-   "profession": "Leatherworking",
-   "makes": {
-    "item": 279941,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "item": 2319,
-     "count": 5
-    },
-    {
-     "item": 2321,
-     "count": 3
-    },
-    {
-     "item": 4470,
-     "count": 2
-    }
-   ],
-   "tools": [],
-   "station": null,
-   "skill": {
-    "learn": 125,
-    "trainer": null,
-    "yellow": 125,
-    "grey": 130
-   },
-   "sources": [
-    "item"
-   ],
-   "recipe_items": [
-    {
-     "item": 273096,
-     "learn_skill": 125
-    }
-   ],
-   "issues": [],
-   "zockify": {
-    "sources": [
-     "drop"
-    ],
-    "where": [
-     "Drop: Shadowfang Keep (Razorclaw the Butcher)"
     ]
    }
   },
@@ -75064,6 +75070,43 @@
     ],
     "where": []
    }
+  },
+  {
+   "spell": 1294289,
+   "name": "Centaur Hoofwarmers",
+   "profession": "Leatherworking",
+   "makes": {
+    "item": 274490,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "item": 4304,
+     "count": 12
+    },
+    {
+     "item": 8343,
+     "count": 2
+    }
+   ],
+   "tools": [],
+   "station": null,
+   "skill": {
+    "learn": 165,
+    "trainer": null,
+    "yellow": 170,
+    "grey": 180
+   },
+   "sources": [
+    "item"
+   ],
+   "recipe_items": [
+    {
+     "item": 274491,
+     "learn_skill": 165
+    }
+   ],
+   "issues": []
   },
   {
    "spell": 9196,
@@ -95857,7 +95900,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -96037,7 +96080,7 @@
     "learn": null,
     "trainer": null,
     "yellow": 140,
-    "grey": 145
+    "grey": 140
    },
    "sources": [
     "trainer_inferred"
@@ -96409,7 +96452,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -96441,7 +96484,7 @@
     "learn": 20,
     "trainer": 20,
     "yellow": 20,
-    "grey": 25
+    "grey": 20
    },
    "sources": [
     "trainer"
@@ -99567,7 +99610,7 @@
    "reagents": [
     {
      "item": 2997,
-     "count": 4
+     "count": 5
     },
     {
      "item": 2605,
@@ -100862,7 +100905,7 @@
    "reagents": [
     {
      "item": 2997,
-     "count": 4
+     "count": 5
     },
     {
      "item": 2604,
@@ -102926,7 +102969,7 @@
     "learn": 140,
     "trainer": null,
     "yellow": 140,
-    "grey": 145
+    "grey": 140
    },
    "sources": [
     "item"
@@ -104522,7 +104565,7 @@
    "reagents": [
     {
      "item": 4305,
-     "count": 4
+     "count": 5
     },
     {
      "item": 4234,
@@ -104864,7 +104907,7 @@
    "reagents": [
     {
      "item": 4305,
-     "count": 5
+     "count": 6
     },
     {
      "item": 2325,
@@ -108702,7 +108745,7 @@
    "reagents": [
     {
      "item": 4339,
-     "count": 4
+     "count": 5
     },
     {
      "item": 2604,
@@ -119639,7 +119682,7 @@
    "quality": 1,
    "buy_price": 40,
    "sell_price": 10,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "769": {
@@ -119671,7 +119714,7 @@
    "quality": 1,
    "buy_price": 80,
    "sell_price": 20,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "787": {
@@ -119703,7 +119746,7 @@
    "quality": 1,
    "buy_price": 100,
    "sell_price": 25,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "929": {
@@ -119711,7 +119754,7 @@
    "quality": 1,
    "buy_price": 300,
    "sell_price": 75,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "1015": {
@@ -119855,7 +119898,7 @@
    "quality": 1,
    "buy_price": 500,
    "sell_price": 125,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "2251": {
@@ -120079,7 +120122,7 @@
    "quality": 1,
    "buy_price": 40,
    "sell_price": 10,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "2449": {
@@ -120087,7 +120130,7 @@
    "quality": 1,
    "buy_price": 80,
    "sell_price": 20,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "2450": {
@@ -120111,7 +120154,7 @@
    "quality": 1,
    "buy_price": 100,
    "sell_price": 25,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "2454": {
@@ -120327,7 +120370,7 @@
    "quality": 1,
    "buy_price": 1500,
    "sell_price": 375,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "2596": {
@@ -120335,7 +120378,7 @@
    "quality": 1,
    "buy_price": 120,
    "sell_price": 30,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "2598": {
@@ -120543,7 +120586,7 @@
    "quality": 1,
    "buy_price": 50,
    "sell_price": 12,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "2770": {
@@ -120903,7 +120946,7 @@
    "quality": 1,
    "buy_price": 100,
    "sell_price": 25,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "3030": {
@@ -120983,7 +121026,7 @@
    "quality": 1,
    "buy_price": 200,
    "sell_price": 50,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "3356": {
@@ -120991,7 +121034,7 @@
    "quality": 1,
    "buy_price": 120,
    "sell_price": 30,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "3357": {
@@ -120999,7 +121042,7 @@
    "quality": 1,
    "buy_price": 300,
    "sell_price": 75,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "3358": {
@@ -121063,7 +121106,7 @@
    "quality": 1,
    "buy_price": 120,
    "sell_price": 30,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "3386": {
@@ -121583,7 +121626,7 @@
    "quality": 1,
    "buy_price": 1600,
    "sell_price": 400,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "3735": {
@@ -121679,7 +121722,7 @@
    "quality": 1,
    "buy_price": 480,
    "sell_price": 120,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "3828": {
@@ -122839,7 +122882,7 @@
    "quality": 1,
    "buy_price": 480,
    "sell_price": 120,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "4362": {
@@ -122863,7 +122906,7 @@
    "quality": 1,
    "buy_price": 48,
    "sell_price": 12,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "4365": {
@@ -122919,7 +122962,7 @@
    "quality": 1,
    "buy_price": 800,
    "sell_price": 200,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "4372": {
@@ -123063,7 +123106,7 @@
    "quality": 1,
    "buy_price": 3000,
    "sell_price": 750,
-   "vendor": null,
+   "vendor": "limited",
    "disenchant": null
   },
   "4390": {
@@ -123399,7 +123442,7 @@
    "quality": 1,
    "buy_price": 25,
    "sell_price": 6,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "4609": {
@@ -123407,7 +123450,7 @@
    "quality": 1,
    "buy_price": 1000,
    "sell_price": 250,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "4611": {
@@ -123663,7 +123706,7 @@
    "quality": 1,
    "buy_price": 400,
    "sell_price": 100,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "5486": {
@@ -123695,7 +123738,7 @@
    "quality": 1,
    "buy_price": 1200,
    "sell_price": 300,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "5498": {
@@ -123863,7 +123906,7 @@
    "quality": 1,
    "buy_price": 1800,
    "sell_price": 450,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "5643": {
@@ -123935,7 +123978,7 @@
    "quality": 1,
    "buy_price": 200,
    "sell_price": 50,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "5772": {
@@ -124023,7 +124066,7 @@
    "quality": 1,
    "buy_price": 550,
    "sell_price": 137,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "5787": {
@@ -124031,7 +124074,7 @@
    "quality": 1,
    "buy_price": 600,
    "sell_price": 150,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "5788": {
@@ -124039,7 +124082,7 @@
    "quality": 2,
    "buy_price": 650,
    "sell_price": 162,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "5789": {
@@ -124127,7 +124170,7 @@
    "quality": 1,
    "buy_price": 650,
    "sell_price": 162,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "5974": {
@@ -124175,7 +124218,7 @@
    "quality": 1,
    "buy_price": 5000,
    "sell_price": 1250,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6040": {
@@ -124287,7 +124330,7 @@
    "quality": 1,
    "buy_price": 800,
    "sell_price": 200,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6054": {
@@ -124295,7 +124338,7 @@
    "quality": 1,
    "buy_price": 900,
    "sell_price": 225,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6055": {
@@ -124303,7 +124346,7 @@
    "quality": 1,
    "buy_price": 1500,
    "sell_price": 375,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6056": {
@@ -124311,7 +124354,7 @@
    "quality": 1,
    "buy_price": 2000,
    "sell_price": 500,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6057": {
@@ -124319,7 +124362,7 @@
    "quality": 1,
    "buy_price": 2000,
    "sell_price": 500,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6068": {
@@ -124327,7 +124370,7 @@
    "quality": 1,
    "buy_price": 1500,
    "sell_price": 375,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6149": {
@@ -124463,7 +124506,7 @@
    "quality": 1,
    "buy_price": 200,
    "sell_price": 50,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6271": {
@@ -124495,7 +124538,7 @@
    "quality": 1,
    "buy_price": 800,
    "sell_price": 200,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6289": {
@@ -124575,7 +124618,7 @@
    "quality": 1,
    "buy_price": 400,
    "sell_price": 100,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6329": {
@@ -124775,7 +124818,7 @@
    "quality": 2,
    "buy_price": 1000,
    "sell_price": 250,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "6384": {
@@ -125719,7 +125762,7 @@
    "quality": 1,
    "buy_price": 2000,
    "sell_price": 500,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "7363": {
@@ -125743,7 +125786,7 @@
    "quality": 2,
    "buy_price": 2000,
    "sell_price": 500,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "7372": {
@@ -125895,7 +125938,7 @@
    "quality": 1,
    "buy_price": 1200,
    "sell_price": 300,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "7561": {
@@ -126487,6 +126530,14 @@
    "quality": 2,
    "buy_price": 10000,
    "sell_price": 2500,
+   "vendor": null,
+   "disenchant": null
+  },
+  "7994": {
+   "name": "Plans: Orcish War Leggings",
+   "quality": 2,
+   "buy_price": 500,
+   "sell_price": 100,
    "vendor": null,
    "disenchant": null
   },
@@ -127511,7 +127562,7 @@
    "quality": 1,
    "buy_price": 9000,
    "sell_price": 2250,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "9303": {
@@ -127519,7 +127570,7 @@
    "quality": 1,
    "buy_price": 8000,
    "sell_price": 2000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "9304": {
@@ -127527,7 +127578,7 @@
    "quality": 1,
    "buy_price": 8000,
    "sell_price": 2000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "9305": {
@@ -127535,7 +127586,7 @@
    "quality": 1,
    "buy_price": 8000,
    "sell_price": 2000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "9312": {
@@ -128615,7 +128666,7 @@
    "quality": 1,
    "buy_price": 3000,
    "sell_price": 750,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "10938": {
@@ -128671,7 +128722,7 @@
    "quality": 2,
    "buy_price": 800,
    "sell_price": 200,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "11040": {
@@ -128727,7 +128778,7 @@
    "quality": 2,
    "buy_price": 2500,
    "sell_price": 625,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "11128": {
@@ -128831,7 +128882,7 @@
    "quality": 2,
    "buy_price": 3000,
    "sell_price": 750,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "11164": {
@@ -129247,7 +129298,7 @@
    "quality": 1,
    "buy_price": 4400,
    "sell_price": 1100,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "12164": {
@@ -129255,7 +129306,7 @@
    "quality": 1,
    "buy_price": 4400,
    "sell_price": 1100,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "12184": {
@@ -129439,7 +129490,7 @@
    "quality": 1,
    "buy_price": 5000,
    "sell_price": 1250,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "12229": {
@@ -129447,7 +129498,7 @@
    "quality": 1,
    "buy_price": 5000,
    "sell_price": 1250,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "12231": {
@@ -129455,7 +129506,7 @@
    "quality": 1,
    "buy_price": 3000,
    "sell_price": 750,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "12232": {
@@ -129471,7 +129522,7 @@
    "quality": 1,
    "buy_price": 3000,
    "sell_price": 750,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "12239": {
@@ -129487,7 +129538,7 @@
    "quality": 1,
    "buy_price": 7000,
    "sell_price": 1750,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "12259": {
@@ -130583,7 +130634,7 @@
    "quality": 1,
    "buy_price": 50000,
    "sell_price": 12500,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13180": {
@@ -130623,7 +130674,7 @@
    "quality": 1,
    "buy_price": 1000,
    "sell_price": 250,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13310": {
@@ -130631,7 +130682,7 @@
    "quality": 1,
    "buy_price": 2000,
    "sell_price": 500,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13311": {
@@ -130855,7 +130906,7 @@
    "quality": 1,
    "buy_price": 12000,
    "sell_price": 3000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13478": {
@@ -131407,7 +131458,7 @@
    "quality": 1,
    "buy_price": 16000,
    "sell_price": 4000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13940": {
@@ -131415,7 +131466,7 @@
    "quality": 1,
    "buy_price": 16000,
    "sell_price": 4000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13941": {
@@ -131423,7 +131474,7 @@
    "quality": 1,
    "buy_price": 16000,
    "sell_price": 4000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13942": {
@@ -131431,7 +131482,7 @@
    "quality": 1,
    "buy_price": 16000,
    "sell_price": 4000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13943": {
@@ -131439,7 +131490,7 @@
    "quality": 1,
    "buy_price": 16000,
    "sell_price": 4000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13945": {
@@ -131447,7 +131498,7 @@
    "quality": 1,
    "buy_price": 20000,
    "sell_price": 5000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13946": {
@@ -131455,7 +131506,7 @@
    "quality": 1,
    "buy_price": 20000,
    "sell_price": 5000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13947": {
@@ -131463,7 +131514,7 @@
    "quality": 1,
    "buy_price": 20000,
    "sell_price": 5000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13948": {
@@ -131471,7 +131522,7 @@
    "quality": 1,
    "buy_price": 20000,
    "sell_price": 5000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "13949": {
@@ -131479,7 +131530,7 @@
    "quality": 1,
    "buy_price": 20000,
    "sell_price": 5000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "14042": {
@@ -132783,7 +132834,7 @@
    "quality": 1,
    "buy_price": 12000,
    "sell_price": 3000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "15726": {
@@ -133359,7 +133410,7 @@
    "quality": 1,
    "buy_price": 12000,
    "sell_price": 3000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "16042": {
@@ -133367,7 +133418,7 @@
    "quality": 1,
    "buy_price": 12000,
    "sell_price": 3000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "16043": {
@@ -133503,7 +133554,7 @@
    "quality": 1,
    "buy_price": 2200,
    "sell_price": 550,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "16113": {
@@ -133511,7 +133562,7 @@
    "quality": 1,
    "buy_price": 5000,
    "sell_price": 1250,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "16202": {
@@ -134207,7 +134258,7 @@
    "quality": 1,
    "buy_price": 12000,
    "sell_price": 3000,
-   "vendor": null,
+   "vendor": "unlimited",
    "disenchant": null
   },
   "18160": {
@@ -134759,7 +134810,7 @@
    "quality": 1,
    "buy_price": 1800,
    "sell_price": 450,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "18650": {
@@ -134775,7 +134826,7 @@
    "quality": 1,
    "buy_price": 12000,
    "sell_price": 3000,
-   "vendor": "limited",
+   "vendor": "unlimited",
    "disenchant": null
   },
   "18652": {
@@ -139005,7 +139056,7 @@
   "247754": {
    "name": "Minor Arcane Elixir",
    "quality": 1,
-   "buy_price": 125,
+   "buy_price": 25,
    "sell_price": 5,
    "vendor": null,
    "disenchant": null
@@ -139030,6 +139081,14 @@
    "name": "Novice's Practice Wand",
    "quality": 1,
    "buy_price": 237,
+   "sell_price": 5,
+   "vendor": null,
+   "disenchant": null
+  },
+  "247884": {
+   "name": "Luminous Residue",
+   "quality": 1,
+   "buy_price": 100,
    "sell_price": 5,
    "vendor": null,
    "disenchant": null
@@ -140717,8 +140776,8 @@
   "250482": {
    "name": "Glowing Copper Boots",
    "quality": 3,
-   "buy_price": 1024,
-   "sell_price": 256,
+   "buy_price": 1034,
+   "sell_price": 207,
    "vendor": null,
    "disenchant": "335"
   },
@@ -140765,120 +140824,120 @@
   "250488": {
    "name": "Veteran's Chain Shirt",
    "quality": 3,
-   "buy_price": 4873,
-   "sell_price": 974,
+   "buy_price": 2439,
+   "sell_price": 488,
    "vendor": null,
    "disenchant": "336"
   },
   "250489": {
    "name": "Guard's Chain Shirt",
    "quality": 3,
-   "buy_price": 4891,
-   "sell_price": 978,
+   "buy_price": 2464,
+   "sell_price": 493,
    "vendor": null,
    "disenchant": "336"
   },
   "250490": {
    "name": "Protector's Chain Shirt",
    "quality": 3,
-   "buy_price": 1952,
-   "sell_price": 488,
+   "buy_price": 2513,
+   "sell_price": 503,
    "vendor": null,
    "disenchant": "336"
   },
   "250491": {
    "name": "Acolyte's Chain Shirt",
    "quality": 3,
-   "buy_price": 1252,
-   "sell_price": 313,
+   "buy_price": 2513,
+   "sell_price": 503,
    "vendor": null,
    "disenchant": "336"
   },
   "250492": {
    "name": "Crusader's Chain Shirt",
    "quality": 3,
-   "buy_price": 1824,
-   "sell_price": 456,
+   "buy_price": 2489,
+   "sell_price": 498,
    "vendor": null,
    "disenchant": "336"
   },
   "250493": {
    "name": "Veteran's Chain Leggings",
    "quality": 3,
-   "buy_price": 9475,
-   "sell_price": 1895,
+   "buy_price": 4823,
+   "sell_price": 965,
    "vendor": null,
    "disenchant": "9"
   },
   "250494": {
    "name": "Guard's Chain Leggings",
    "quality": 3,
-   "buy_price": 9771,
-   "sell_price": 1954,
+   "buy_price": 4921,
+   "sell_price": 984,
    "vendor": null,
    "disenchant": "9"
   },
   "250495": {
    "name": "Protector's Chain Leggings",
    "quality": 3,
-   "buy_price": 3152,
-   "sell_price": 788,
+   "buy_price": 4823,
+   "sell_price": 965,
    "vendor": null,
    "disenchant": "9"
   },
   "250496": {
    "name": "Acolyte's Chain Leggings",
    "quality": 3,
-   "buy_price": 3124,
-   "sell_price": 781,
+   "buy_price": 4823,
+   "sell_price": 965,
    "vendor": null,
    "disenchant": "9"
   },
   "250497": {
    "name": "Crusader's Chain Leggings",
    "quality": 3,
-   "buy_price": 3204,
-   "sell_price": 801,
+   "buy_price": 5019,
+   "sell_price": 1004,
    "vendor": null,
    "disenchant": "9"
   },
   "250498": {
    "name": "Veteran's Chain Helm",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 6372,
+   "sell_price": 1274,
    "vendor": null,
    "disenchant": "11"
   },
   "250499": {
    "name": "Guard's Chain Helm",
    "quality": 3,
-   "buy_price": 12404,
-   "sell_price": 2480,
+   "buy_price": 6309,
+   "sell_price": 1262,
    "vendor": null,
    "disenchant": "11"
   },
   "250500": {
    "name": "Protector's Chain Helm",
    "quality": 3,
-   "buy_price": 4404,
-   "sell_price": 1101,
+   "buy_price": 6372,
+   "sell_price": 1274,
    "vendor": null,
    "disenchant": "11"
   },
   "250501": {
    "name": "Acolyte's Chain Helm",
    "quality": 3,
-   "buy_price": 4352,
-   "sell_price": 1088,
+   "buy_price": 6309,
+   "sell_price": 1262,
    "vendor": null,
    "disenchant": "11"
   },
   "250502": {
    "name": "Crusader's Chain Helm",
    "quality": 3,
-   "buy_price": 4096,
-   "sell_price": 1024,
+   "buy_price": 6372,
+   "sell_price": 1274,
    "vendor": null,
    "disenchant": "11"
   },
@@ -141229,120 +141288,120 @@
   "250546": {
    "name": "Officer's Boots",
    "quality": 3,
-   "buy_price": 13284,
-   "sell_price": 3321,
+   "buy_price": 24828,
+   "sell_price": 4966,
    "vendor": null,
    "disenchant": "23"
   },
   "250547": {
    "name": "Sentinel's Boots",
    "quality": 3,
-   "buy_price": 13404,
-   "sell_price": 3351,
+   "buy_price": 25079,
+   "sell_price": 5016,
    "vendor": null,
    "disenchant": "23"
   },
   "250548": {
    "name": "Warder's Boots",
    "quality": 3,
-   "buy_price": 13428,
-   "sell_price": 3357,
+   "buy_price": 25079,
+   "sell_price": 5016,
    "vendor": null,
    "disenchant": "23"
   },
   "250549": {
    "name": "Prefect's Boots",
    "quality": 3,
-   "buy_price": 49974,
-   "sell_price": 9994,
+   "buy_price": 25079,
+   "sell_price": 5016,
    "vendor": null,
    "disenchant": "23"
   },
   "250550": {
    "name": "Justicar's Boots",
    "quality": 3,
-   "buy_price": 13552,
-   "sell_price": 3388,
+   "buy_price": 25079,
+   "sell_price": 5016,
    "vendor": null,
    "disenchant": "23"
   },
   "250551": {
    "name": "Officer's Gloves",
    "quality": 3,
-   "buy_price": 65891,
-   "sell_price": 13178,
+   "buy_price": 33435,
+   "sell_price": 6687,
    "vendor": null,
    "disenchant": "34"
   },
   "250552": {
    "name": "Sentinel's Gloves",
    "quality": 3,
-   "buy_price": 66138,
-   "sell_price": 13227,
+   "buy_price": 33101,
+   "sell_price": 6620,
    "vendor": null,
    "disenchant": "34"
   },
   "250553": {
    "name": "Warder's Gloves",
    "quality": 3,
-   "buy_price": 66378,
-   "sell_price": 13275,
+   "buy_price": 33101,
+   "sell_price": 6620,
    "vendor": null,
    "disenchant": "34"
   },
   "250554": {
    "name": "Prefect's Gloves",
    "quality": 3,
-   "buy_price": 66625,
-   "sell_price": 13325,
+   "buy_price": 33101,
+   "sell_price": 6620,
    "vendor": null,
    "disenchant": "34"
   },
   "250555": {
    "name": "Justicar's Gloves",
    "quality": 3,
-   "buy_price": 66871,
-   "sell_price": 13374,
+   "buy_price": 33769,
+   "sell_price": 6754,
    "vendor": null,
    "disenchant": "34"
   },
   "250556": {
    "name": "Officer's Belt",
    "quality": 3,
-   "buy_price": 13110,
-   "sell_price": 2622,
+   "buy_price": 6891,
+   "sell_price": 1378,
    "vendor": null,
    "disenchant": "15"
   },
   "250557": {
    "name": "Sentinel's Belt",
    "quality": 3,
-   "buy_price": 13157,
-   "sell_price": 2631,
+   "buy_price": 6687,
+   "sell_price": 1337,
    "vendor": null,
    "disenchant": "15"
   },
   "250558": {
    "name": "Warder's Belt",
    "quality": 3,
-   "buy_price": 13550,
-   "sell_price": 2710,
+   "buy_price": 6891,
+   "sell_price": 1378,
    "vendor": null,
    "disenchant": "15"
   },
   "250559": {
    "name": "Prefect's Belt",
    "quality": 3,
-   "buy_price": 13598,
-   "sell_price": 2719,
+   "buy_price": 6959,
+   "sell_price": 1392,
    "vendor": null,
    "disenchant": "15"
   },
   "250560": {
    "name": "Justicar's Belt",
    "quality": 3,
-   "buy_price": 13646,
-   "sell_price": 2729,
+   "buy_price": 6823,
+   "sell_price": 1365,
    "vendor": null,
    "disenchant": "15"
   },
@@ -141821,16 +141880,16 @@
   "250620": {
    "name": "Gemmed Copper Boots",
    "quality": 3,
-   "buy_price": 2009,
-   "sell_price": 401,
+   "buy_price": 1014,
+   "sell_price": 203,
    "vendor": null,
    "disenchant": "335"
   },
   "250621": {
    "name": "Strange Copper Boots",
    "quality": 3,
-   "buy_price": 972,
-   "sell_price": 243,
+   "buy_price": 953,
+   "sell_price": 191,
    "vendor": null,
    "disenchant": "335"
   },
@@ -143365,32 +143424,32 @@
   "252424": {
    "name": "Black Whelp Slippers",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 750,
+   "sell_price": 150,
    "vendor": null,
    "disenchant": "335"
   },
   "252425": {
    "name": "Dark Leather Boots",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 783,
+   "sell_price": 157,
    "vendor": null,
    "disenchant": "335"
   },
   "252426": {
    "name": "Murloc Scale Shoes",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 789,
+   "sell_price": 158,
    "vendor": null,
    "disenchant": "335"
   },
   "252427": {
    "name": "Moonglow Boots",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 789,
+   "sell_price": 158,
    "vendor": null,
    "disenchant": "335"
   },
@@ -143445,16 +143504,16 @@
   "252434": {
    "name": "Defender's Leather Armor",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 2150,
+   "sell_price": 430,
    "vendor": null,
    "disenchant": "336"
   },
   "252435": {
    "name": "Totemic Leather Armor",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 2129,
+   "sell_price": 426,
    "vendor": null,
    "disenchant": "336"
   },
@@ -143525,16 +143584,16 @@
   "252445": {
    "name": "Defender's Leather Pants",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 4171,
+   "sell_price": 834,
    "vendor": null,
    "disenchant": "9"
   },
   "252446": {
    "name": "Totemic Leather Pants",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 4213,
+   "sell_price": 843,
    "vendor": null,
    "disenchant": "9"
   },
@@ -143597,16 +143656,16 @@
   "252455": {
    "name": "Defender's Leather Helm",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5192,
+   "sell_price": 1038,
    "vendor": null,
    "disenchant": "11"
   },
   "252456": {
    "name": "Totemic Leather Helm",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5244,
+   "sell_price": 1049,
    "vendor": null,
    "disenchant": "11"
   },
@@ -143629,24 +143688,24 @@
   "252459": {
    "name": "Prowler's Leather Belt",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5367,
+   "sell_price": 1073,
    "vendor": null,
    "disenchant": "15"
   },
   "252460": {
    "name": "Warden's Leather Belt",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5367,
+   "sell_price": 1073,
    "vendor": null,
    "disenchant": "15"
   },
   "252461": {
    "name": "Skirmisher's Leather Belt",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5367,
+   "sell_price": 1073,
    "vendor": null,
    "disenchant": "15"
   },
@@ -143669,16 +143728,16 @@
   "252465": {
    "name": "Prowler's Leather Shoes",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 18793,
+   "sell_price": 3759,
    "vendor": null,
    "disenchant": "23"
   },
   "252466": {
    "name": "Warden's Leather Shoes",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 18421,
+   "sell_price": 3684,
    "vendor": null,
    "disenchant": "23"
   },
@@ -143861,32 +143920,32 @@
   "252490": {
    "name": "Brawler's Leather Armor",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 2129,
+   "sell_price": 426,
    "vendor": null,
    "disenchant": "336"
   },
   "252491": {
    "name": "Trapper's Leather Armor",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 2129,
+   "sell_price": 426,
    "vendor": null,
    "disenchant": "336"
   },
   "252492": {
    "name": "Stormrider's Leather Armor",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 2129,
+   "sell_price": 426,
    "vendor": null,
    "disenchant": "336"
   },
   "252493": {
    "name": "Wisdom's Leather Armor",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 2172,
+   "sell_price": 434,
    "vendor": null,
    "disenchant": "336"
   },
@@ -143941,32 +144000,32 @@
   "252500": {
    "name": "Brawler's Leather Pants",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 4341,
+   "sell_price": 868,
    "vendor": null,
    "disenchant": "9"
   },
   "252501": {
    "name": "Trapper's Leather Pants",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 4171,
+   "sell_price": 834,
    "vendor": null,
    "disenchant": "9"
   },
   "252502": {
    "name": "Stormrider's Leather Pants",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 4171,
+   "sell_price": 834,
    "vendor": null,
    "disenchant": "9"
   },
   "252503": {
    "name": "Wisdom's Leather Pants",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 4341,
+   "sell_price": 868,
    "vendor": null,
    "disenchant": "9"
   },
@@ -144037,32 +144096,32 @@
   "252512": {
    "name": "Brawler's Leather Helm",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5038,
+   "sell_price": 1008,
    "vendor": null,
    "disenchant": "11"
   },
   "252513": {
    "name": "Trapper's Leather Helm",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5038,
+   "sell_price": 1008,
    "vendor": null,
    "disenchant": "11"
   },
   "252514": {
    "name": "Stormrider's Leather Helm",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5090,
+   "sell_price": 1018,
    "vendor": null,
    "disenchant": "11"
   },
   "252515": {
    "name": "Wisdom's Leather Helm",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5244,
+   "sell_price": 1049,
    "vendor": null,
    "disenchant": "11"
   },
@@ -144101,32 +144160,32 @@
   "252520": {
    "name": "Skulker's Leather Belt",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5474,
+   "sell_price": 1095,
    "vendor": null,
    "disenchant": "15"
   },
   "252521": {
    "name": "Stalker's Leather Belt",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5313,
+   "sell_price": 1063,
    "vendor": null,
    "disenchant": "15"
   },
   "252522": {
    "name": "Skycaller's Leather Belt",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5421,
+   "sell_price": 1084,
    "vendor": null,
    "disenchant": "15"
   },
   "252523": {
    "name": "Mender's Leather Belt",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 5260,
+   "sell_price": 1052,
    "vendor": null,
    "disenchant": "15"
   },
@@ -144189,24 +144248,24 @@
   "252531": {
    "name": "Skulker's Leather Shoes",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 18607,
+   "sell_price": 3721,
    "vendor": null,
    "disenchant": "23"
   },
   "252532": {
    "name": "Skycaller's Leather Shoes",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 18421,
+   "sell_price": 3684,
    "vendor": null,
    "disenchant": "23"
   },
   "252533": {
    "name": "Mender's Leather Shoes",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 18607,
+   "sell_price": 3721,
    "vendor": null,
    "disenchant": "23"
   },
@@ -144317,40 +144376,40 @@
   "252547": {
    "name": "Prowler's Leather Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 25245,
+   "sell_price": 5049,
    "vendor": null,
    "disenchant": "34"
   },
   "252548": {
    "name": "Skulker's Leather Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 24503,
+   "sell_price": 4901,
    "vendor": null,
    "disenchant": "34"
   },
   "252549": {
    "name": "Warden's Leather Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 24503,
+   "sell_price": 4901,
    "vendor": null,
    "disenchant": "34"
   },
   "252550": {
    "name": "Skycaller's Leather Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 24255,
+   "sell_price": 4851,
    "vendor": null,
    "disenchant": "34"
   },
   "252551": {
    "name": "Mender's Leather Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 24998,
+   "sell_price": 5000,
    "vendor": null,
    "disenchant": "34"
   },
@@ -144437,32 +144496,32 @@
   "252562": {
    "name": "Stalker's Mail Boots",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 22150,
+   "sell_price": 4430,
    "vendor": null,
    "disenchant": "23"
   },
   "252563": {
    "name": "Skycaller's Mail Boots",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 21933,
+   "sell_price": 4387,
    "vendor": null,
    "disenchant": "23"
   },
   "252564": {
    "name": "Skirmisher's Mail Boots",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 21282,
+   "sell_price": 4256,
    "vendor": null,
    "disenchant": "23"
   },
   "252565": {
    "name": "Mender's Mail Boots",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 21499,
+   "sell_price": 4300,
    "vendor": null,
    "disenchant": "23"
   },
@@ -144613,32 +144672,32 @@
   "252584": {
    "name": "Stalker's Mail Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 29329,
+   "sell_price": 5866,
    "vendor": null,
    "disenchant": "34"
   },
   "252585": {
    "name": "Skycaller's Mail Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 29329,
+   "sell_price": 5866,
    "vendor": null,
    "disenchant": "34"
   },
   "252586": {
    "name": "Skirmisher's Mail Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 29329,
+   "sell_price": 5866,
    "vendor": null,
    "disenchant": "34"
   },
   "252587": {
    "name": "Mender's Mail Gauntlets",
    "quality": 3,
-   "buy_price": 0,
-   "sell_price": 0,
+   "buy_price": 29039,
+   "sell_price": 5808,
    "vendor": null,
    "disenchant": "34"
   },
@@ -146389,8 +146448,8 @@
   "253901": {
    "name": "Filigreed Pristine Gown",
    "quality": 3,
-   "buy_price": 3466,
-   "sell_price": 693,
+   "buy_price": 1768,
+   "sell_price": 354,
    "vendor": null,
    "disenchant": "336"
   },
@@ -146405,8 +146464,8 @@
   "253903": {
    "name": "Filigreed Silky Gown",
    "quality": 3,
-   "buy_price": 3492,
-   "sell_price": 698,
+   "buy_price": 1711,
+   "sell_price": 342,
    "vendor": null,
    "disenchant": "336"
   },
@@ -146421,8 +146480,8 @@
   "253905": {
    "name": "Filigreed Flame Gown",
    "quality": 3,
-   "buy_price": 3516,
-   "sell_price": 703,
+   "buy_price": 1723,
+   "sell_price": 345,
    "vendor": null,
    "disenchant": "336"
   },
@@ -146437,8 +146496,8 @@
   "253907": {
    "name": "Filigreed Shadow Gown",
    "quality": 3,
-   "buy_price": 3542,
-   "sell_price": 708,
+   "buy_price": 1736,
+   "sell_price": 347,
    "vendor": null,
    "disenchant": "336"
   },
@@ -146453,8 +146512,8 @@
   "253909": {
    "name": "Filigreed Pearly Gown",
    "quality": 3,
-   "buy_price": 3567,
-   "sell_price": 713,
+   "buy_price": 1766,
+   "sell_price": 353,
    "vendor": null,
    "disenchant": "336"
   },
@@ -146469,8 +146528,8 @@
   "253911": {
    "name": "Filigreed Shining Gown",
    "quality": 3,
-   "buy_price": 3250,
-   "sell_price": 650,
+   "buy_price": 1658,
+   "sell_price": 332,
    "vendor": null,
    "disenchant": "336"
   },
@@ -146677,8 +146736,8 @@
   "253937": {
    "name": "Filigreed Pristine Leggings",
    "quality": 3,
-   "buy_price": 6516,
-   "sell_price": 1303,
+   "buy_price": 3291,
+   "sell_price": 658,
    "vendor": null,
    "disenchant": "9"
   },
@@ -146693,8 +146752,8 @@
   "253939": {
    "name": "Filigreed Silky Leggings",
    "quality": 3,
-   "buy_price": 6564,
-   "sell_price": 1312,
+   "buy_price": 3249,
+   "sell_price": 650,
    "vendor": null,
    "disenchant": "9"
   },
@@ -146709,8 +146768,8 @@
   "253941": {
    "name": "Filigreed Flame Leggings",
    "quality": 3,
-   "buy_price": 6612,
-   "sell_price": 1322,
+   "buy_price": 3372,
+   "sell_price": 674,
    "vendor": null,
    "disenchant": "9"
   },
@@ -146725,8 +146784,8 @@
   "253943": {
    "name": "Filigreed Shadow Leggings",
    "quality": 3,
-   "buy_price": 6660,
-   "sell_price": 1332,
+   "buy_price": 3297,
+   "sell_price": 659,
    "vendor": null,
    "disenchant": "9"
   },
@@ -146741,8 +146800,8 @@
   "253945": {
    "name": "Filigreed Pearly Leggings",
    "quality": 3,
-   "buy_price": 6708,
-   "sell_price": 1341,
+   "buy_price": 3421,
+   "sell_price": 684,
    "vendor": null,
    "disenchant": "9"
   },
@@ -146757,8 +146816,8 @@
   "253947": {
    "name": "Filigreed Shining Leggings",
    "quality": 3,
-   "buy_price": 6755,
-   "sell_price": 1351,
+   "buy_price": 3412,
+   "sell_price": 682,
    "vendor": null,
    "disenchant": "9"
   },
@@ -146981,8 +147040,8 @@
   "253975": {
    "name": "Filigreed Pristine Circlet",
    "quality": 3,
-   "buy_price": 8025,
-   "sell_price": 1605,
+   "buy_price": 4013,
+   "sell_price": 803,
    "vendor": null,
    "disenchant": "11"
   },
@@ -146997,8 +147056,8 @@
   "253977": {
    "name": "Filigreed Silky Circlet",
    "quality": 3,
-   "buy_price": 8084,
-   "sell_price": 1616,
+   "buy_price": 3961,
+   "sell_price": 792,
    "vendor": null,
    "disenchant": "11"
   },
@@ -147013,8 +147072,8 @@
   "253979": {
    "name": "Filigreed Flame Circlet",
    "quality": 3,
-   "buy_price": 8144,
-   "sell_price": 1628,
+   "buy_price": 4031,
+   "sell_price": 806,
    "vendor": null,
    "disenchant": "11"
   },
@@ -147029,8 +147088,8 @@
   "253981": {
    "name": "Filigreed Shadow Circlet",
    "quality": 3,
-   "buy_price": 8203,
-   "sell_price": 1640,
+   "buy_price": 4184,
+   "sell_price": 837,
    "vendor": null,
    "disenchant": "11"
   },
@@ -147045,8 +147104,8 @@
   "253983": {
    "name": "Filigreed Pearly Circlet",
    "quality": 3,
-   "buy_price": 8477,
-   "sell_price": 1695,
+   "buy_price": 4239,
+   "sell_price": 848,
    "vendor": null,
    "disenchant": "11"
   },
@@ -147061,8 +147120,8 @@
   "253985": {
    "name": "Filigreed Shining Circlet",
    "quality": 3,
-   "buy_price": 7727,
-   "sell_price": 1545,
+   "buy_price": 3941,
+   "sell_price": 788,
    "vendor": null,
    "disenchant": "11"
   },
@@ -147189,8 +147248,8 @@
   "254001": {
    "name": "Gilded Slippers",
    "quality": 3,
-   "buy_price": 13555,
-   "sell_price": 2711,
+   "buy_price": 6778,
+   "sell_price": 1356,
    "vendor": null,
    "disenchant": "15"
   },
@@ -147205,8 +147264,8 @@
   "254003": {
    "name": "Frothing Slippers",
    "quality": 3,
-   "buy_price": 13650,
-   "sell_price": 2730,
+   "buy_price": 6825,
+   "sell_price": 1365,
    "vendor": null,
    "disenchant": "15"
   },
@@ -147221,8 +147280,8 @@
   "254005": {
    "name": "Fiery Slippers",
    "quality": 3,
-   "buy_price": 12443,
-   "sell_price": 2488,
+   "buy_price": 6222,
+   "sell_price": 1244,
    "vendor": null,
    "disenchant": "15"
   },
@@ -147237,8 +147296,8 @@
   "254007": {
    "name": "Black Slippers",
    "quality": 3,
-   "buy_price": 12538,
-   "sell_price": 2507,
+   "buy_price": 6269,
+   "sell_price": 1254,
    "vendor": null,
    "disenchant": "15"
   },
@@ -147253,8 +147312,8 @@
   "254009": {
    "name": "Golden Slippers",
    "quality": 3,
-   "buy_price": 12634,
-   "sell_price": 2526,
+   "buy_price": 6317,
+   "sell_price": 1263,
    "vendor": null,
    "disenchant": "15"
   },
@@ -147269,8 +147328,8 @@
   "254011": {
    "name": "Radiant Slippers",
    "quality": 3,
-   "buy_price": 12729,
-   "sell_price": 2545,
+   "buy_price": 6365,
+   "sell_price": 1273,
    "vendor": null,
    "disenchant": "15"
   },
@@ -147477,8 +147536,8 @@
   "254037": {
    "name": "Gilded Cord",
    "quality": 3,
-   "buy_price": 19947,
-   "sell_price": 3989,
+   "buy_price": 9974,
+   "sell_price": 1995,
    "vendor": null,
    "disenchant": "23"
   },
@@ -147493,8 +147552,8 @@
   "254039": {
    "name": "Frothing Cord",
    "quality": 3,
-   "buy_price": 20091,
-   "sell_price": 4018,
+   "buy_price": 10046,
+   "sell_price": 2009,
    "vendor": null,
    "disenchant": "23"
   },
@@ -147509,8 +147568,8 @@
   "254041": {
    "name": "Fiery Cord",
    "quality": 3,
-   "buy_price": 20233,
-   "sell_price": 4046,
+   "buy_price": 10117,
+   "sell_price": 2023,
    "vendor": null,
    "disenchant": "23"
   },
@@ -147525,8 +147584,8 @@
   "254043": {
    "name": "Black Cord",
    "quality": 3,
-   "buy_price": 20377,
-   "sell_price": 4075,
+   "buy_price": 10189,
+   "sell_price": 2038,
    "vendor": null,
    "disenchant": "23"
   },
@@ -147541,8 +147600,8 @@
   "254045": {
    "name": "Golden Cord",
    "quality": 3,
-   "buy_price": 18572,
-   "sell_price": 3714,
+   "buy_price": 9286,
+   "sell_price": 1857,
    "vendor": null,
    "disenchant": "23"
   },
@@ -147557,8 +147616,8 @@
   "254047": {
    "name": "Radiant Cord",
    "quality": 3,
-   "buy_price": 19231,
-   "sell_price": 3846,
+   "buy_price": 9616,
+   "sell_price": 1923,
    "vendor": null,
    "disenchant": "23"
   },
@@ -147941,8 +148000,8 @@
   "254095": {
    "name": "Gilded Gloves",
    "quality": 3,
-   "buy_price": 39575,
-   "sell_price": 7915,
+   "buy_price": 19788,
+   "sell_price": 3958,
    "vendor": null,
    "disenchant": "34"
   },
@@ -147957,8 +148016,8 @@
   "254097": {
    "name": "Frothing Gloves",
    "quality": 3,
-   "buy_price": 36059,
-   "sell_price": 7211,
+   "buy_price": 18030,
+   "sell_price": 3606,
    "vendor": null,
    "disenchant": "34"
   },
@@ -147973,8 +148032,8 @@
   "254099": {
    "name": "Fiery Gloves",
    "quality": 3,
-   "buy_price": 36339,
-   "sell_price": 7267,
+   "buy_price": 18170,
+   "sell_price": 3634,
    "vendor": null,
    "disenchant": "34"
   },
@@ -147989,8 +148048,8 @@
   "254101": {
    "name": "Black Gloves",
    "quality": 3,
-   "buy_price": 36616,
-   "sell_price": 7323,
+   "buy_price": 18308,
+   "sell_price": 3662,
    "vendor": null,
    "disenchant": "34"
   },
@@ -148005,8 +148064,8 @@
   "254103": {
    "name": "Golden Gloves",
    "quality": 3,
-   "buy_price": 36896,
-   "sell_price": 7379,
+   "buy_price": 18448,
+   "sell_price": 3690,
    "vendor": null,
    "disenchant": "34"
   },
@@ -148021,8 +148080,8 @@
   "254105": {
    "name": "Radiant Gloves",
    "quality": 3,
-   "buy_price": 37173,
-   "sell_price": 7434,
+   "buy_price": 18587,
+   "sell_price": 3717,
    "vendor": null,
    "disenchant": "34"
   },
@@ -149373,48 +149432,48 @@
   "273125": {
    "name": "Lich's Index Finger",
    "quality": 2,
-   "buy_price": 100000,
-   "sell_price": 25000,
+   "buy_price": 20000,
+   "sell_price": 5000,
    "vendor": null,
    "disenchant": null
   },
   "273127": {
    "name": "Golem Heart",
    "quality": 2,
-   "buy_price": 100000,
-   "sell_price": 25000,
+   "buy_price": 20000,
+   "sell_price": 5000,
    "vendor": null,
    "disenchant": null
   },
   "273128": {
    "name": "Maker's Spark",
    "quality": 2,
-   "buy_price": 100000,
-   "sell_price": 25000,
+   "buy_price": 20000,
+   "sell_price": 5000,
    "vendor": null,
    "disenchant": null
   },
   "273129": {
    "name": "Essence of Anarchy",
    "quality": 2,
-   "buy_price": 100000,
-   "sell_price": 25000,
+   "buy_price": 20000,
+   "sell_price": 5000,
    "vendor": null,
    "disenchant": null
   },
   "273130": {
    "name": "Undeath Engine",
    "quality": 2,
-   "buy_price": 100000,
-   "sell_price": 25000,
+   "buy_price": 20000,
+   "sell_price": 5000,
    "vendor": null,
    "disenchant": null
   },
   "273131": {
    "name": "Bottled Screams",
    "quality": 2,
-   "buy_price": 100000,
-   "sell_price": 25000,
+   "buy_price": 20000,
+   "sell_price": 5000,
    "vendor": null,
    "disenchant": null
   },
@@ -150154,6 +150213,22 @@
    "vendor": null,
    "disenchant": null
   },
+  "274490": {
+   "name": "Centaur Hoofwarmers",
+   "quality": 2,
+   "buy_price": 35550,
+   "sell_price": 7110,
+   "vendor": null,
+   "disenchant": "21"
+  },
+  "274491": {
+   "name": "Pattern: Centaur Hoofwarmers",
+   "quality": 2,
+   "buy_price": 5000,
+   "sell_price": 1250,
+   "vendor": null,
+   "disenchant": null
+  },
   "274971": {
    "name": "Briny Seafood Stew",
    "quality": 1,
@@ -150576,7 +150651,7 @@
    "buy_price": 201040,
    "sell_price": 40208,
    "vendor": null,
-   "disenchant": "54"
+   "disenchant": "48"
   },
   "276539": {
    "name": "Spiritcaller Gloves",
@@ -150584,7 +150659,7 @@
    "buy_price": 100906,
    "sell_price": 20181,
    "vendor": null,
-   "disenchant": "54"
+   "disenchant": "48"
   },
   "276540": {
    "name": "Spiritcaller Mantle",
@@ -150592,7 +150667,7 @@
    "buy_price": 152615,
    "sell_price": 30523,
    "vendor": null,
-   "disenchant": "54"
+   "disenchant": "48"
   },
   "276541": {
    "name": "Spiritcaller Boots",
@@ -150600,7 +150675,7 @@
    "buy_price": 153197,
    "sell_price": 30639,
    "vendor": null,
-   "disenchant": "54"
+   "disenchant": "48"
   },
   "276542": {
    "name": "Pattern: Spiritcaller Kilt",
@@ -153342,7 +153417,7 @@
      "max": 6
     },
     {
-     "item": 10998,
+     "item": 10939,
      "chance": 75,
      "min": 1,
      "max": 2
@@ -155086,7 +155161,7 @@
      "item": 11175,
      "chance": 20,
      "min": 1,
-     "max": 2
+     "max": 3
     },
     {
      "item": 11178,
@@ -155256,7 +155331,7 @@
      "item": 11175,
      "chance": 75,
      "min": 1,
-     "max": 2
+     "max": 3
     },
     {
      "item": 11178,
@@ -155783,7 +155858,16 @@
     22081,
     22090,
     22099,
-    22110
+    22110,
+    226820,
+    226850,
+    226878,
+    226902,
+    226926,
+    226942,
+    226966,
+    226998,
+    227038
    ]
   },
   "44": {
@@ -155923,6 +156007,7 @@
     19810,
     19811,
     20368,
+    208222,
     250615,
     281586,
     281587,
@@ -156189,7 +156274,6 @@
     16993,
     20646,
     20647,
-    208222,
     236760,
     250616,
     274383,
@@ -156272,6 +156356,33 @@
     22668,
     22678,
     191312,
+    226819,
+    226821,
+    226822,
+    226849,
+    226851,
+    226852,
+    226877,
+    226879,
+    226880,
+    226901,
+    226903,
+    226904,
+    226925,
+    226927,
+    226928,
+    226941,
+    226943,
+    226944,
+    226965,
+    226967,
+    226968,
+    226997,
+    226999,
+    227000,
+    227037,
+    227039,
+    227040,
     272394,
     272395,
     272396,
@@ -156283,7 +156394,11 @@
     272403,
     272404,
     272405,
-    272410
+    272410,
+    276538,
+    276539,
+    276540,
+    276541
    ]
   },
   "49": {
@@ -156483,6 +156598,42 @@
     23197,
     23199,
     23203,
+    226815,
+    226816,
+    226817,
+    226818,
+    226845,
+    226846,
+    226847,
+    226848,
+    226873,
+    226874,
+    226875,
+    226876,
+    226897,
+    226898,
+    226899,
+    226900,
+    226921,
+    226922,
+    226923,
+    226924,
+    226937,
+    226938,
+    226939,
+    226940,
+    226961,
+    226962,
+    226963,
+    226964,
+    226993,
+    226994,
+    226995,
+    226996,
+    227033,
+    227034,
+    227035,
+    227036,
     228176,
     250595,
     250596,
@@ -157208,10 +157359,6 @@
     252606,
     273878,
     274027,
-    276538,
-    276539,
-    276540,
-    276541,
     279247,
     279248,
     279249,
@@ -157444,6 +157591,24 @@
     }
    ],
    "items": []
+  },
+  "247883": {
+   "class": 7,
+   "quality": 2,
+   "min_level": 10,
+   "max_level": 10,
+   "skill": null,
+   "results": [
+    {
+     "item": 247884,
+     "chance": 100,
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "items": [
+    247883
+   ]
   }
  },
  "no_disenchant": [
